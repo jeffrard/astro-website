@@ -62,6 +62,8 @@ nav .btn { padding: 11px 20px; }
 .hero h1 { font-size: clamp(42px, 6.4vw, 80px); margin-top: 14px; }
 .hero p.lede { font-size: 19px; color: var(--muted); max-width: 32em; margin-top: 22px; }
 .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero .trust { display: flex; align-items: center; gap: 8px; margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.hero .trust svg { flex: none; color: var(--accent); }
 .fan { position: relative; height: 360px; max-width: 100%; }
 .chip { position: absolute; left: 50%; bottom: 0; width: 150px; height: 300px; margin-left: -75px; border-radius: 10px; background: var(--surface); box-shadow: 0 10px 30px rgba(10,15,25,.14); transform-origin: 50% 92%; overflow: hidden; display: flex; flex-direction: column; animation: fanIn .9s cubic-bezier(.2,.8,.2,1) both; }
 .chip .swatch { flex: 1; }

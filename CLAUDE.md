@@ -32,6 +32,7 @@ Marketing site for Astro Painting Co. LLC, a residential painting company servin
 - Instagram: @astropaintingco
 - Services: interior painting and exterior painting only (no cabinet refinishing)
 - Offer: free on-site assessment with written estimate
+- Insurance: general liability (say "Fully insured"; not "licensed"). It appears under the hero buttons, in the FAQ, in every footer, and in the `HousePainter` description. Never post the certificate of insurance on the site: it goes to clients with their written estimate, with the homeowner named as certificate holder.
 - Service area, always called "Twin Cities East Metro and St. Croix Valley" (not "western Wisconsin"):
   - Wisconsin: River Falls, Hammond, Hudson, Roberts, Baldwin, New Richmond, Somerset, Prescott, Ellsworth, Spring Valley, Woodville, Glenwood City
   - Minnesota: Woodbury, Stillwater, Lake Elmo, Oakdale, Cottage Grove, Afton, Hastings, Bayport, Oak Park Heights, Mahtomedi
